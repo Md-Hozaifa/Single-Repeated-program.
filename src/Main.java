@@ -1,4 +1,4 @@
-/*This program is use to find out  the signle repeated element from the array
+/*This program is use to find out  the single repeated element from the array
 
         here we used XOR(^) operator concept*/
 
